@@ -1,9 +1,9 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix eco: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/taxa/pelecanus-conspicillatus> a eco:WaterbirdSpecimen ;
+<https://ns.civics.au/ecopunk/entity/taxa/pelecanus-conspicillatus> a eco:WaterbirdSpecimen ;
     dct:title "Australian Pelican" ;
     dwc:scientificName "Pelecanus conspicillatus" ;
     dwc:vernacularName "Australian pelican" ;
@@ -16,7 +16,7 @@
     eco:groundContact "toe_or_web_y_0" ;
     eco:buoyancySpecificGravity "0.62"^^xsd:decimal ;
     eco:nonViolent true ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/pelecanus-conspicillatus#socket_foot_plant> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/pelecanus-conspicillatus#socket_bill_forage> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/pelecanus-conspicillatus#socket_jetty_perch> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/pelecanus-conspicillatus#socket_gaze> .
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/pelecanus-conspicillatus#socket_foot_plant> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/pelecanus-conspicillatus#socket_bill_forage> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/pelecanus-conspicillatus#socket_jetty_perch> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/pelecanus-conspicillatus#socket_gaze> .
