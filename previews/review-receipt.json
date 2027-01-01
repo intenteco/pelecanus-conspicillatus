@@ -19,7 +19,7 @@
       0.5346099734306335,
       0.019500017166137695
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 28,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 15920,
     "vertex_count": 8086,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 256640,
-    "path": "\\/?/<workspace>/eco-intent/pelecanus-conspicillatus/dist/pelecanus-conspicillatus.10d",
-    "sha256": "dc180ca5b52661a4f37e8425f3aef48a7d50f0cc638727b7c5c168b4187e4873"
+    "bytes": 2305216,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\pelecanus-conspicillatus\\subd\\export\\pelecanus-conspicillatus-pbr.10d",
+    "sha256": "3a04fa1d4b5ff1eab8d4e04f14fc44c783a48729f5de76f097a97e102871ac0f"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 179426,
+      "bytes": 4785599,
       "camera_distance_applied": 3.78830885887146,
       "camera_distance_requested": 3.78830885887146,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "b1f17814f7d9e4f7fae174e321bf602da822f5d47f5a2d1fb80b38261607b9aa",
+      "sha256": "17f0377b07ac511ca7ba47bb31962d6b19c6cb2215aeb93f05069a35be350be6",
       "width": 2048
     },
     {
-      "bytes": 166827,
+      "bytes": 4758684,
       "camera_distance_applied": 3.78830885887146,
       "camera_distance_requested": 3.78830885887146,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "95c07d485079b176f7a4193b044509584a4f520fa86644ccaca717243cb8c36e",
+      "sha256": "8e3e3f8833b6d6a5a3f0299327a6f5f289e9e026c0bc5283508cab16a184c914",
       "width": 2048
     },
     {
-      "bytes": 151376,
+      "bytes": 4735049,
       "camera_distance_applied": 3.78830885887146,
       "camera_distance_requested": 3.78830885887146,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "77114784c5d7ec7bd22320f027dd7bab6a9cf0ce3a8a3907a566d04832ead357",
+      "sha256": "4ec3fdedf72cc28f07edfeeab855609c0769203df863a8f636bc8d66bd91ad57",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-21",
-  "slug": "pelecanus-conspicillatus",
-  "inspected_by_generator": false
+  ]
 }
