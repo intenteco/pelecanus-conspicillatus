@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1557760,
-    "path": "\\\\?\\C:\\github\\eco-intent\\pelecanus-conspicillatus\\dist\\pelecanus-conspicillatus-pbr.10d",
+    "path": "pelecanus-conspicillatus/dist/pelecanus-conspicillatus-pbr.10d",
     "sha256": "c0b50e0ba1837a57b31d28beb3b89bd9d41cbe6cc08851f9a3cba8f3c141590f"
   },
   "textures": {
     "asset_key": "outputs/pelecanus-conspicillatus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\pelecanus-conspicillatus\\dist\\pelecanus-conspicillatus.hmc",
+    "hmc_path": "pelecanus-conspicillatus/dist/pelecanus-conspicillatus.hmc",
     "hmc_sha256": "94e82e55bd84fe165c9a4b01a5a935f7058341dc4d5ab7d59414bd3d6ed5f68e",
     "requested": 2,
     "resident": 2
